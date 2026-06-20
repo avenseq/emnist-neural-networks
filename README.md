@@ -87,5 +87,5 @@ emnist-neural-networks/
 **Антон Горьков** — студент 3 курса «Информатика и вычислительная техника» (СПбПУ),
 развиваюсь в направлении Data Science / ML.
 
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@avenseq](https://github.com/avenseq)
 - Telegram: [@avens_eq](https://t.me/avens_eq)
