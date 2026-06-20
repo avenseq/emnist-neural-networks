@@ -1,0 +1,13 @@
+# Общие зависимости для всех трёх проектов.
+# Установка: pip install -r requirements.txt
+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3      # метрики и confusion matrix (Lab3)
+torch>=2.0             # полносвязная сеть (Lab1)
+minisom>=2.3           # самоорганизующиеся карты Кохонена (Lab3)
+
+# Для запуска ноутбуков
+jupyter>=1.0
+notebook>=7.0

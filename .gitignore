@@ -1,0 +1,39 @@
+# ---- Данные (не храним в репозитории, см. data/README.md) ----
+*.csv
+data/*.csv
+emnist-letters-train.csv
+emnist-letters-test.csv
+
+# ---- Резюме с персональными данными (хранится локально) ----
+Резюме/
+resume/
+*.pdf
+
+# ---- Старые исходные папки (бэкап, не для публикации) ----
+Lab1/
+Lab2/
+Lab3/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ---- Окружение и IDE ----
+.idea/
+.vscode/
+.DS_Store
+
+# ---- Сохранённые веса моделей ----
+*.pt
+*.pth
+*.pkl
+*.npy
